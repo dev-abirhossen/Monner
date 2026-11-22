@@ -8,6 +8,7 @@ import FaqLayout from "./components/layout/FaqLayout"
 import SequrityIndex from "./pages/faqPage/faqSequrityPage/SequrityIndex"
 import BeginnerIndex from "./pages/faqPage/beginnerPage/BeginnerIndex"
 import ContactIndex from "./pages/contactPage/ContactIndex"
+import SolutionIndex from "./pages/solutionPage/SolutionIndex"
 
 function App() {
   const router = createBrowserRouter(
@@ -19,6 +20,7 @@ function App() {
           <Route path="about" element={<AboutIndex />} />
           <Route path="/faq" element={<FaqIndex />} />
           <Route path="/contact" element={<ContactIndex/>}/>
+          <Route path="/solution" element={<SolutionIndex/>}/>
           <Route element={<FaqLayout />}>
             <Route path="/sequrity" element={<SequrityIndex />} />
             <Route path="/beginner" element={<BeginnerIndex />} />

@@ -8,31 +8,39 @@ import { BsFillTelephoneForwardFill } from "react-icons/bs";
 import { IoLocationSharp } from "react-icons/io5";
 import { companyData } from '../../dummyData/companyData'
 import { newsData } from '../../dummyData/newsData'
-import { NavLink } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
+import { MdOutlineKeyboardDoubleArrowUp } from "react-icons/md";
 
 
 
 const Footer = () => {
+
   const footerHead = `font-bold font-Monts text-2xl text-white`
+  const handleScroll =()=>{
+    window.scrollTo({
+      top:0,
+      behavior:'smooth'
+    })
+  }
   return (
-    <footer className='bg-linear-to-r from-blue3 to-bluebiolate pt-27.5 pb-29'>
+    <footer className='bg-linear-to-r from-blue3 to-bluebiolate pt-27.5 pb-29 relative'>
       <Container>
-        <div className='grid grid-cols-3 gap-23.75'>
+        <div className='grid grid-cols-3 gap-23.75 '>
           <div>
             <Image src={logoImg} alt='logoImg' />
             <Paragraph className={"max-w-71.25 mt-5.75 font-lato font-normal text-base text-white leading-7"} text={"Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin commodo"} />
             <div className='flex items-center gap-4.5 mt-4'>
               <GrMail className='text-[#FF5851]' />
-              <span className='font-bold font-lato text-base text-white leading-6.25'>monnersupport@email.com</span>
+              <Link to={"#"} className='font-bold font-lato text-base text-white leading-6.25'>monnersupport@email.com</Link>
             </div>
             <div className='flex items-center gap-4.5 mt-3.75'>
               <BsFillTelephoneForwardFill className='text-[#FF5851]' />
-              <span className='font-bold font-lato text-base text-white leading-6.25'>(+1) 123-123-123</span>
+              <Link to={"#"} className='font-bold font-lato text-base text-white leading-6.25'>(+1) 123-123-123</Link>
             </div>
             <div className='flex items-center gap-4.5 mt-3.75'>
               <IoLocationSharp className='text-[#FF5851]' />
-              <span className='font-bold font-lato text-base text-white leading-6.25'>275 Jimmy Way
-                Copperopolis, California(CA), 95228</span>
+              <Link to={"#"} className='font-bold font-lato text-base text-white leading-6.25'>275 Jimmy Way
+                Copperopolis, California(CA), 95228</Link>
             </div>
           </div>
           <div className='mt-5'>
@@ -57,6 +65,9 @@ const Footer = () => {
               ))}
             </ul>
           </div>
+        </div>
+        <div onClick={handleScroll} className='absolute left-1/2 -translate-1/2 bottom-2' >
+          <span><MdOutlineKeyboardDoubleArrowUp className='text-3xl text-white cursor-pointer'/></span>
         </div>
       </Container>
     </footer>

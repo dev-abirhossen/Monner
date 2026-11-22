@@ -9,7 +9,6 @@ const Questions = () => {
     return (
         <>
             <section>
-                <Breadcrumb label={"FAQ"} rootPage={"Home"}/>
                 <Container>
                     <div className='text-center mt-26.5'>
                         <h3 className="font-bold font-Monts text-black1 text-[34px] ">Frequently Asked Questions </h3>

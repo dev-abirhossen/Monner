@@ -2,10 +2,11 @@ import React from 'react'
 import Container from './Container'
 import { MdKeyboardArrowRight } from 'react-icons/md'
 import Paragraph from '../utils/Paragraph'
+import breadCrumbImg from '../../assets/images/breadCrumbImg.jpg'
 
 const Breadcrumb = ({label, rootPage}) => {
     return (
-        <section className='bg-linear-to-r from-[10%] via-[70%] via-[#FF357D] from-[#141778] to-[#550096] '>
+        <section style={{backgroundImage: `url(${breadCrumbImg})`}}>
             <Container>
                 <div className='flex flex-col justify-center items-center pt-20.5 pb-31'>
                     <h2 className='font-bold font-Monts text-[34px] text-white leading-12 uppercase'>{label}</h2>

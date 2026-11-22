@@ -15,7 +15,7 @@ const Location = () => {
     name: "", email: '', companyName: "", phone: ""
   })
   const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
-  
+
   const handleChange = (event) => {
     const { name, value } = event.target
     setformData((prevData) => ({
@@ -24,7 +24,7 @@ const Location = () => {
     seterror((prevData) => ({
       ...prevData, [name]: ""
     }))
-    console.log(name,value)
+    console.log(name, value)
   }
   const validation = () => {
     const validationError = {}
@@ -41,7 +41,7 @@ const Location = () => {
     }
     if (!formData.phone.trim()) {
       validationError.phone = "Please Enter Your Phone Number"
-    }else if(formData.phone.length < 10){
+    } else if (formData.phone.length < 10) {
       validationError.phone = "Please Enter a Valid Phone Number"
     }
     return validationError
@@ -57,7 +57,7 @@ const Location = () => {
   }
 
   return (
-    <section>handleChange      <Breadcrumb label={"Contact Us"} rootPage={"Home"} />
+    <section>
       <Container>
         <div className='flex justify-center mt-23.25'>
           <div className='max-w-205 flex gap-13.75'>
@@ -78,25 +78,25 @@ const Location = () => {
             <form noValidate onSubmit={handleSubmit}>
               <div className="flex gap-4 flex-col">
                 <div className='flex gap-4 justify-center mt-3.25 '>
-                <div>
-                  <Input name={"name"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.name ? 'border-red-500' : 'default'}`} type={"text"} placeholder={"Your Name"} />
-                <span className='text-red-500'>{error.name}</span>
+                  <div>
+                    <Input name={"name"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.name ? 'border-red-500' : 'default'}`} type={"text"} placeholder={"Your Name"} />
+                    <span className='text-red-500'>{error.name}</span>
+                  </div>
+                  <div>
+                    <Input name={"email"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.email ? 'border-red-500' : 'default'}`} type={"email"} placeholder={"Your Email"} />
+                    <span className='text-red-500'>{error.email}</span>
+                  </div>
                 </div>
-                <div>
-                  <Input name={"email"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.email ? 'border-red-500' : 'default'}`} type={"email"} placeholder={"Your Email"} />
-                <span className='text-red-500'>{error.email}</span>
+                <div className='flex gap-4 justify-center mt-3.25'>
+                  <div>
+                    <Input name={"companyName"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.companyName ? 'border-red-500' : 'default'}`} type={"text"} placeholder={"Company Name"} />
+                    <span className='text-red-500'>{error.companyName}</span>
+                  </div>
+                  <div>
+                    <Input name={"phone"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.phone ? 'border-red-500' : 'default'}`} type={"number"} placeholder={"Phone Number"} />
+                    <span className='text-red-500'>{error.phone}</span>
+                  </div>
                 </div>
-              </div>
-              <div className='flex gap-4 justify-center mt-3.25'>
-                <div>
-                  <Input name={"companyName"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.companyName ? 'border-red-500' : 'default'}`} type={"text"} placeholder={"Company Name"} />
-                <span className='text-red-500'>{error.companyName}</span>
-                </div>
-                <div>
-                  <Input name={"phone"} onchange={handleChange} className={`py-2.5 px-5 w-88.5 border border-gray3 rounded-3xl outline-0 ${error.phone ? 'border-red-500' : 'default'}`} type={"number"} placeholder={"Phone Number"} />
-                  <span className='text-red-500'>{error.phone}</span>
-                </div>
-              </div>
               </div>
               <textarea className='px-5 py-2.5 h-54.75 w-181.25 rounded-3xl border border-gray3 mt-4.5 outline-0' name="" placeholder='Tell About Your Project'></textarea>
               <PrimaryBtn type={"submit"} className={"bg-linear-to-r from-[#FF357D] to-[#FF6F33] text-white px-21.25 mt-4.25 mb-25"} text={"Send"} />
