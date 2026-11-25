@@ -1,13 +1,14 @@
 import React from 'react'
-import Questions from '../../components/pages/faq/Questions'
-import FaqLayout from '../../components/layout/FaqLayout'
 import Breadcrumb from '../../components/common/Breadcrumb'
+import Answer from '../../components/pages/faq/Answer'
+import Questions from '../../components/pages/faq/Questions'
 
 const FaqIndex = () => {
   return (
     <>
       <Breadcrumb rootPage={"Home"} label={"FAQ"}/>
-      <FaqLayout />
+      <Questions/>
+      <Answer/>
     </>
   )
 }

@@ -3,12 +3,9 @@ import HomeIndex from "./pages/homePage/HomeIndex"
 import AboutIndex from "./pages/aboutPage/AboutIndex"
 import RootLayout from "./components/layout/RootLayout"
 import ErrorPage from "./components/layout/ErrorPage"
-import FaqIndex from "./pages/faqPage/FaqIndex"
-import FaqLayout from "./components/layout/FaqLayout"
-import SequrityIndex from "./pages/faqPage/faqSequrityPage/SequrityIndex"
-import BeginnerIndex from "./pages/faqPage/beginnerPage/BeginnerIndex"
 import ContactIndex from "./pages/contactPage/ContactIndex"
 import SolutionIndex from "./pages/solutionPage/SolutionIndex"
+import FaqIndex from "./pages/faqPage/FaqIndex"
 
 function App() {
   const router = createBrowserRouter(
@@ -21,10 +18,6 @@ function App() {
           <Route path="/faq" element={<FaqIndex />} />
           <Route path="/contact" element={<ContactIndex/>}/>
           <Route path="/solution" element={<SolutionIndex/>}/>
-          <Route element={<FaqLayout />}>
-            <Route path="/sequrity" element={<SequrityIndex />} />
-            <Route path="/beginner" element={<BeginnerIndex />} />
-          </Route>
         </Route>
       </>
     )

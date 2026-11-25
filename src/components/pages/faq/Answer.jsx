@@ -11,7 +11,7 @@ const Answer = () => {
     return (
         <section>
             <Container>
-                <div className='grid grid-cols-2 items-center '>
+                <div className='grid grid-cols-2 items-center  '>
                     <div className='mt-30.5 mb-40'>
                     <h5 className='font-Monts font-bold text-[42px] text-[#1920E0] '>Need More Answers?</h5>
                     <ul className='flex flex-col gap-2.5 mt-5.75'>

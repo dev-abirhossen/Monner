@@ -72,10 +72,10 @@ const Location = () => {
           </div>
         </div>
         <div className='flex justify-center mt-18 '>
-          <div className='max-w-181.25'>
+          <div className='max-w-181.25 flex flex-col items-center'>
             <h4 className='font-bold font-Monts text-[34px] text-black1 '>We are ready to help grow your idea</h4>
             <Paragraph className={"font-lato font-normal text-base text-gray2 leading6.5"} text={"Ut feugiat dictum consequat. Aenean varius, augue malesuada eleifend faucibus"} />
-            <form noValidate onSubmit={handleSubmit}>
+            <form className='flex flex-col items-center' noValidate onSubmit={handleSubmit}>
               <div className="flex gap-4 flex-col">
                 <div className='flex gap-4 justify-center mt-3.25 '>
                   <div>
@@ -99,7 +99,7 @@ const Location = () => {
                 </div>
               </div>
               <textarea className='px-5 py-2.5 h-54.75 w-181.25 rounded-3xl border border-gray3 mt-4.5 outline-0' name="" placeholder='Tell About Your Project'></textarea>
-              <PrimaryBtn type={"submit"} className={"bg-linear-to-r from-[#FF357D] to-[#FF6F33] text-white px-21.25 mt-4.25 mb-25"} text={"Send"} />
+              <PrimaryBtn type={"submit"} className={"bg-(image:--contactBtnLinear) text-black px-21.25 mt-4.25 mb-25"} text={"Send"} />
             </form>
           </div>
         </div>

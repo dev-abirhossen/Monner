@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+:root {
+  --contactBtnLinear: linear-gradient(to right, #FF357D 0%, #FF6F33 100%);
+    --backgorund-image-redToOrange: #243c5a;
+  --background-image-icon: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(42, 42, 255, 1) 50%);
+}
 
 /* ========font-family start here============== */
 @theme {
@@ -22,6 +27,7 @@
   --color-blue: #5F5FFF;
   --color-blue2: #141778;
   --color-blue3: #2A2AFF;
+  --color-blue4: #1920E0;
   --color-bluebiolate: #550096;
   --color-gray1: #AEADAD;
   --color-gray2: #727272;
@@ -31,8 +37,7 @@
   /* =============color end here ========== */
 
   /* =============Gredient color start =========== */
-  --backgorund-image-redToOrange: #243c5a;
-  --background-image-icon: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(42, 42, 255, 1) 50%);
+
   /* =============Gredient color end =========== */
 
   /* =============media query start =========== */
