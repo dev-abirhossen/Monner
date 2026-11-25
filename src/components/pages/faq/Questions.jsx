@@ -23,6 +23,14 @@ const Questions = () => {
                                 <button onClick={()=>setisActive(item.keyArt)} key={index} className={`relative font-Monts inline-block font-bold text-lg  tracking-[0.33px] hover:text-blue4 after:w-0 after:content-[''] after:absolute after:bg-blue4 hover:after:w-full after:left-1/2 after:-translate-1/2 after:-bottom-1 after:h-0.5 after:transition-all after:duration-300 ${item.keyArt === isActive? "text-blue4 after:w-full": "text-gray2"}`}>{item.tablabel}</button>
                             ))}
                         </div>
+                        <div className='mt-14 grid grid-cols-2 gap-y-9 gap-x-11'>
+                            {faqBodyData.find((item)=>item.keyArt === isActive)?.desc.map((contentItem,contentIndex)=>(
+                            <div>
+                                <Heading className={"font-bold font-Monts text-base text-black1 tracking-[0.33px]"} variant='h4' text={contentItem.title}/>
+                                <Paragraph className={"font-normal font-lato text-base text-gray2 leading-6.5"} text={contentItem.descLine}/>
+                            </div>
+                            ))}
+                        </div>
                     </div>
                 </Container>
             </section>
