@@ -3,6 +3,8 @@ import Container from '../../common/Container'
 import Heading from '../../utils/Heading'
 import Paragraph from '../../utils/Paragraph'
 import { serviceScore } from '../../../dummyData/serviceScore'
+import servicesImg from "../../../assets/images/serviceIcon.png"
+import ServicesBox from '../../common/ServicesBox'
 
 const Project = () => {
   return (
@@ -16,12 +18,15 @@ const Project = () => {
         </div>
         <div className='flex items-center justify-center gap-25'>
           {serviceScore.map((item, index) => (
-          <div key={index} className='max-w-44.75 last:after:w-0 text-center relative after:content-"[]" after:absolute after:w-[2px] after:h-19.5 after:bg-gray2 after:-right-12.5 after:top-3 '>
-            <Heading className={"text-red1 text-[38px] font-Monts font-bold tracking-[0.13px]"} text={item.heading} />
-            <Paragraph className={"font-bold font-lato text-black1 text-base "} text={item.desc} />
-          </div>
-        ))}
+            <div key={index} className='max-w-44.75 last:after:w-0 text-center relative after:content-"[]" after:absolute after:w-[2px] after:h-19.5 after:bg-gray2 after:-right-12.5 after:top-3 '>
+              <Heading className={"text-red1 text-[38px] font-Monts font-bold tracking-[0.13px]"} text={item.heading} />
+              <Paragraph className={"font-bold font-lato text-black1 text-base "} text={item.desc} />
+            </div>
+          ))}
         </div>
+      <div className='mt-25 '>
+         <ServicesBox icon={servicesImg} heading={"Decentralized Finance (DeFi)"} desc={"Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend"}/>
+      </div>
       </Container>
     </section>
   )
