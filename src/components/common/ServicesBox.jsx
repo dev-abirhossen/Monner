@@ -12,8 +12,8 @@ const ServicesBox = ({icon,heading, desc }) => {
             <Heading className={"group-hover:text-white transition-all duration-300 mt-6.25 mb-5.75 font-bold font-Monts text-xl text-black1"} variant='h4' text={heading} />
             <Paragraph className={"group-hover:text-white transition-all duration-300 font-lato font-normal text-base text-gray2 leading-6.5"} text={desc} />
             <NavLink to={"#"} className='flex items-center gap-4.25 mt-1.5'>
-                <Heading className={" text-blue4 font-Monts font-bold text-sm"} text={"Read More"} />
-                <span className='mt-1 text-blue4'><FaArrowRightLong /></span>
+                <NavLink className={"group-hover:text-white text-blue4 font-Monts font-bold text-sm"}>Read More</NavLink>
+                <span className='mt-1 text-blue4 group-hover:text-white'><FaArrowRightLong /></span>
             </NavLink>
         </div>
     )
