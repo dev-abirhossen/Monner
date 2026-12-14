@@ -5,6 +5,7 @@ import Paragraph from '../../utils/Paragraph'
 import { serviceScore } from '../../../dummyData/serviceScore'
 import servicesImg from "../../../assets/images/serviceIcon.png"
 import ServicesBox from '../../common/ServicesBox'
+import { serviceBoxData } from '../../../dummyData/serviceBoxData'
 
 const Project = () => {
   return (
@@ -24,9 +25,11 @@ const Project = () => {
             </div>
           ))}
         </div>
-      <div className='mt-25 '>
-         <ServicesBox icon={servicesImg} heading={"Decentralized Finance (DeFi)"} desc={"Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend"}/>
-      </div>
+        <div  className='mt-25 grid grid-cols-3 gap-y-9 '>
+        {serviceBoxData.map((item, index) => (
+            <ServicesBox key={index} icon={item.icon} heading={item.heading} desc={item.description} />
+          ))}
+          </div>
       </Container>
     </section>
   )
