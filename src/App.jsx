@@ -7,6 +7,7 @@ import ContactIndex from "./pages/contactPage/ContactIndex"
 import SolutionIndex from "./pages/solutionPage/SolutionIndex"
 import FaqIndex from "./pages/faqPage/FaqIndex"
 import ServiceIndex from "./pages/servicePage/ServiceIndex"
+import BlogIndex from "./pages/blogPage/BlogIndex"
 
 function App() {
   const router = createBrowserRouter(
@@ -20,6 +21,7 @@ function App() {
           <Route path="/contact" element={<ContactIndex/>}/>
           <Route path="/solution" element={<SolutionIndex/>}/>
           <Route path="/service" element={<ServiceIndex/>}/>
+          <Route path="/blog" element={<BlogIndex/>}/>
         </Route>
       </>
     )
