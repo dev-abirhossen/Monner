@@ -5,6 +5,7 @@ import Paragraph from '../../utils/Paragraph';
 import { locationData } from '../../../dummyData/locationData';
 import Input from '../../utils/Input';
 import PrimaryBtn from '../../utils/PrimaryBtn';
+import { NavLink } from 'react-router-dom';
 
 
 const Location = () => {
@@ -65,8 +66,8 @@ const Location = () => {
               <div key={index} className='max-w-60 text-center flex flex-col justify-center items-center'>
                 <span className='text-[#00C3B7] text-3xl w-20 h-20 rounded-full shadow-2xl flex justify-center items-center'>{item.icon}</span>
                 <h5 className='font-bold font-Monts text-xl text-black1 mt-1'>{item.label}</h5>
-                <Paragraph className={"font-lato font-bold text-gray2 text-base leading-6.5"} text={item.contact} />
-                <Paragraph className={"font-lato font-bold text-gray2 text-base leading-6.5"} text={item.altContact} />
+                <NavLink to={"tel:(+1) 123-123-123"} className={"font-lato font-bold text-gray2 text-base leading-6.5"}>{item.contact}</NavLink>
+                <NavLink to={"tel:(+1) 202-555-0134"} className={"font-lato font-bold text-gray2 text-base leading-6.5"}>{item.altContact}</NavLink>
               </div>
             ))}
           </div>

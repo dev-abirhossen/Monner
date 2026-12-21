@@ -9,7 +9,7 @@ const ServiceImg = () => {
             <Container>
                 <div className='flex gap-14.75'>
                     {serviceImgData.map((item, index) => (
-                        <div className='w-33.5 h-31.5 rounded-xl overflow-hidden'>
+                        <div key={index} className='w-33.5 h-31.5 rounded-xl overflow-hidden'>
                             <Image className={"object-cover bg-cover size-full "} src={item.img} alt='img'/>
                         </div>
                     ))}
