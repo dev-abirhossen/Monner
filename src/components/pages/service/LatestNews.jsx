@@ -26,7 +26,7 @@ const LatestNews = () => {
                     ))}
                 </div>
                 <div className='grid grid-cols-3 flex-wrap gap-7.25'>
-                    {latestNewsCardData.map((item, index) => (
+                    {latestNewsCardData.slice(0,3).map((item, index) => (
                         <LatestNewsCard key={index} img={item.img} brand={item.brand} date={item.date} title={item.title} description={item.description} />
                     ))}
                 </div>

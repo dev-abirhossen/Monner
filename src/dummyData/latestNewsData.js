@@ -53,4 +53,12 @@ export const latestNewsCardData = [
         title: "Smart Contract Risks and Mitigation in DeFi: A Deep Dive",
         description: "Cras auctor ut turpis in mattis. Aliquam a ultrices massa, in ornare",
     },
+    {
+        id:3,
+        img: latestNewsImg2 ,
+        brand: "R. Brandon",
+        date:"June 8, 2021",
+        title: "Elon Anonymous Video: 9 Things to About the Crypto Warning Message",
+        description: "Cras auctor ut turpis in mattis. Aliquam a ultrices massa, in ornare",
+    },
 ]
