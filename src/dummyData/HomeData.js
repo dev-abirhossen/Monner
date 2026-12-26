@@ -30,3 +30,17 @@ export const HomeData = [
         url:"/contact"
     }
 ]
+
+export const iconDropdown = [
+    {
+        id: 0,
+        label: 'Login',
+        url:"/login"
+    },
+    {
+        id: 1,
+        label: 'Sing Up',
+        url:"/login"
+    },
+
+]
